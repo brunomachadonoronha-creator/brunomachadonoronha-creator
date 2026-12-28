@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Bruno Noronha 👋
 
-<!--
-**brunomachadonoronha-creator/brunomachadonoronha-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder at **Sinergia AI**, building open-source observability, governance, and compliance tooling for AI agents in production.
 
-Here are some ideas to get you started:
+### 🚀 Featured Project
+- **[Atalaia](https://github.com/brunomachadonoronha-creator/atalaia-ai)** — Open-source alerting, deterministic evals, and cryptographic audit logs for AI agents (`MIT`, single container, OTLP/HTTP, SQLite, LGPD-by-design, built-in MCP server).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Stack & Focus
+- **Languages & Frameworks:** Python, FastAPI, SQLite, OpenTelemetry (OTLP), MCP
+- **AI & Governance:** Deterministic agent evals, PII redaction (LGPD), hash-chained audit logs, RAG pipelines
+
+### 📫 Connect
+- **LinkedIn:** [bruno-machado-noronha](https://www.linkedin.com/in/bruno-machado-noronha-57a835bb/)
+- **Email:** brunomachadonoronha@gmail.com
